@@ -1,0 +1,7 @@
+C:\Users\tofiq\Desktop\EcoWeb\EcoWeb\obj\Release\net8.0\PubTmp\Out\EcoWeb.exe
+C:\Users\tofiq\Desktop\EcoWeb\EcoWeb\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+C:\Users\tofiq\Desktop\EcoWeb\EcoWeb\obj\Release\net8.0\PubTmp\Out\appsettings.json
+C:\Users\tofiq\Desktop\EcoWeb\EcoWeb\obj\Release\net8.0\PubTmp\Out\EcoWeb.dll
+C:\Users\tofiq\Desktop\EcoWeb\EcoWeb\obj\Release\net8.0\PubTmp\Out\EcoWeb.deps.json
+C:\Users\tofiq\Desktop\EcoWeb\EcoWeb\obj\Release\net8.0\PubTmp\Out\EcoWeb.runtimeconfig.json
+C:\Users\tofiq\Desktop\EcoWeb\EcoWeb\obj\Release\net8.0\PubTmp\Out\EcoWeb.pdb

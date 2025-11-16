@@ -1,0 +1,192 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tofiq\\Desktop\\EcoWeb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9797E90C-D8BA-43CC-B355-A0B2889F82A1}|EcoWeb\\EcoWeb.csproj|c:\\users\\tofiq\\desktop\\ecoweb\\ecoweb\\wwwroot\\assets\\vendor\\aos\\aos.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{9797E90C-D8BA-43CC-B355-A0B2889F82A1}|EcoWeb\\EcoWeb.csproj|solutionrelative:ecoweb\\wwwroot\\assets\\vendor\\aos\\aos.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9797E90C-D8BA-43CC-B355-A0B2889F82A1}|EcoWeb\\EcoWeb.csproj|c:\\users\\tofiq\\desktop\\ecoweb\\ecoweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9797E90C-D8BA-43CC-B355-A0B2889F82A1}|EcoWeb\\EcoWeb.csproj|solutionrelative:ecoweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9797E90C-D8BA-43CC-B355-A0B2889F82A1}|EcoWeb\\EcoWeb.csproj|c:\\users\\tofiq\\desktop\\ecoweb\\ecoweb\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9797E90C-D8BA-43CC-B355-A0B2889F82A1}|EcoWeb\\EcoWeb.csproj|solutionrelative:ecoweb\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9797E90C-D8BA-43CC-B355-A0B2889F82A1}|EcoWeb\\EcoWeb.csproj|c:\\users\\tofiq\\desktop\\ecoweb\\ecoweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9797E90C-D8BA-43CC-B355-A0B2889F82A1}|EcoWeb\\EcoWeb.csproj|solutionrelative:ecoweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9797E90C-D8BA-43CC-B355-A0B2889F82A1}|EcoWeb\\EcoWeb.csproj|c:\\users\\tofiq\\desktop\\ecoweb\\ecoweb\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9797E90C-D8BA-43CC-B355-A0B2889F82A1}|EcoWeb\\EcoWeb.csproj|solutionrelative:ecoweb\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9797E90C-D8BA-43CC-B355-A0B2889F82A1}|EcoWeb\\EcoWeb.csproj|c:\\users\\tofiq\\desktop\\ecoweb\\ecoweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9797E90C-D8BA-43CC-B355-A0B2889F82A1}|EcoWeb\\EcoWeb.csproj|solutionrelative:ecoweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9797E90C-D8BA-43CC-B355-A0B2889F82A1}|EcoWeb\\EcoWeb.csproj|c:\\users\\tofiq\\desktop\\ecoweb\\ecoweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9797E90C-D8BA-43CC-B355-A0B2889F82A1}|EcoWeb\\EcoWeb.csproj|solutionrelative:ecoweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9797E90C-D8BA-43CC-B355-A0B2889F82A1}|EcoWeb\\EcoWeb.csproj|c:\\users\\tofiq\\desktop\\ecoweb\\ecoweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9797E90C-D8BA-43CC-B355-A0B2889F82A1}|EcoWeb\\EcoWeb.csproj|solutionrelative:ecoweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9797E90C-D8BA-43CC-B355-A0B2889F82A1}|EcoWeb\\EcoWeb.csproj|c:\\users\\tofiq\\desktop\\ecoweb\\ecoweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9797E90C-D8BA-43CC-B355-A0B2889F82A1}|EcoWeb\\EcoWeb.csproj|solutionrelative:ecoweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "aos.js",
+              "DocumentMoniker": "C:\\Users\\tofiq\\Desktop\\EcoWeb\\EcoWeb\\wwwroot\\assets\\vendor\\aos\\aos.js",
+              "RelativeDocumentMoniker": "EcoWeb\\wwwroot\\assets\\vendor\\aos\\aos.js",
+              "ToolTip": "C:\\Users\\tofiq\\Desktop\\EcoWeb\\EcoWeb\\wwwroot\\assets\\vendor\\aos\\aos.js",
+              "RelativeToolTip": "EcoWeb\\wwwroot\\assets\\vendor\\aos\\aos.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-16T03:33:44.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\tofiq\\Desktop\\EcoWeb\\EcoWeb\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "EcoWeb\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\tofiq\\Desktop\\EcoWeb\\EcoWeb\\appsettings.Development.json",
+              "RelativeToolTip": "EcoWeb\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-15T18:32:24.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\tofiq\\Desktop\\EcoWeb\\EcoWeb\\appsettings.json",
+              "RelativeDocumentMoniker": "EcoWeb\\appsettings.json",
+              "ToolTip": "C:\\Users\\tofiq\\Desktop\\EcoWeb\\EcoWeb\\appsettings.json",
+              "RelativeToolTip": "EcoWeb\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-15T13:17:16.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\tofiq\\Desktop\\EcoWeb\\EcoWeb\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "EcoWeb\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\tofiq\\Desktop\\EcoWeb\\EcoWeb\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "EcoWeb\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-15T13:12:24.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\tofiq\\Desktop\\EcoWeb\\EcoWeb\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "EcoWeb\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\tofiq\\Desktop\\EcoWeb\\EcoWeb\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "EcoWeb\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-15T13:17:08.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\tofiq\\Desktop\\EcoWeb\\EcoWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "EcoWeb\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\tofiq\\Desktop\\EcoWeb\\EcoWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "EcoWeb\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-15T13:12:49.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tofiq\\Desktop\\EcoWeb\\EcoWeb\\Program.cs",
+              "RelativeDocumentMoniker": "EcoWeb\\Program.cs",
+              "ToolTip": "C:\\Users\\tofiq\\Desktop\\EcoWeb\\EcoWeb\\Program.cs",
+              "RelativeToolTip": "EcoWeb\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T13:12:48.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\tofiq\\Desktop\\EcoWeb\\EcoWeb\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "EcoWeb\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\tofiq\\Desktop\\EcoWeb\\EcoWeb\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "EcoWeb\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAF4DAAAAAAAAAAAowHgDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-15T13:12:50.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\tofiq\\Desktop\\EcoWeb\\EcoWeb\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "EcoWeb\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\tofiq\\Desktop\\EcoWeb\\EcoWeb\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "EcoWeb\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T13:12:35.496Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
